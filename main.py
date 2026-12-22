@@ -3,6 +3,7 @@
 
 import os
 
+# Gate check: 114 characters, inside the 1-240 limit, no trailing newline.
 ENTRY = (
     "Sorry, I drafted a perfect reply in my Notes app, admired it for "
     "two days, and somehow counted that as sending it."
