@@ -6,7 +6,8 @@
 
 A one-sentence excuse for leaving someone on read: the reply was drafted,
 admired, and mistaken for sent. `main.py` writes that sentence to
-`/output/entry.txt`.
+`/output/entry.txt` and asserts in code that it stays within the 1-240
+character gate.
 
 ## Run it
 

@@ -9,6 +9,10 @@ ENTRY = (
     "two days, and somehow counted that as sending it."
 )
 
+# Enforce the bounty gate at runtime: the entry must be 1-240 characters,
+# so fail before writing anything if a future edit breaks the limit.
+assert 1 <= len(ENTRY) <= 240, f"ENTRY is {len(ENTRY)} chars, gate is 1-240"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
